@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "aetasindustrialis:magnetite_ore",
+    "aetasindustrialis:hematite_ore",
+    "aetasindustrialis:goethite_ore",
+    "aetasindustrialis:limonite_ore",
+    "aetasindustrialis:malachite_ore",
+    "aetasindustrialis:azurite_ore",
+    "aetasindustrialis:cassiterite_ore",
+    "aetasindustrialis:apatite_ore"
+  ]
+}

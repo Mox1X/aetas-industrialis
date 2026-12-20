@@ -1,0 +1,43 @@
+{
+    "source": "ore_flakes.aseprite",
+    "base_layer": "mineral",
+    "fixed_layers": [
+        "stone",
+        "relief"
+    ],
+    "roles": [
+        "shadow",
+        "dark",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "molybdenite_ore": {
+            "palette": [
+                "#29334d",
+                "#425679",
+                "#6484a4",
+                "#96b9d3",
+                "#cde4f2"
+            ]
+        },
+        "wolframite_ore": {
+            "palette": [
+                "#211a22",
+                "#38313b",
+                "#534951",
+                "#815038",
+                "#b5794c"
+            ],
+            "pattern_layer": "rim"
+        }
+    }
+}

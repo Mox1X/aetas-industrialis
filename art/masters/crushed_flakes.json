@@ -1,0 +1,48 @@
+{
+    "source": "crushed_flakes.aseprite",
+    "base_layer": "mineral",
+    "stone_layer": "stone",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#202020",
+        "#404040",
+        "#606060",
+        "#848484",
+        "#aaaaaa",
+        "#d2d2d2",
+        "#fafafa"
+    ],
+    "stone_palette": [
+        "#383838",
+        "#606060",
+        "#909090",
+        "#c0c0c0"
+    ],
+    "items": {
+        "crushed_molybdenite": {
+            "palette": [
+                "#1e233b",
+                "#344061",
+                "#485478",
+                "#536d92",
+                "#7593b3",
+                "#96b6cf",
+                "#c1dbe9"
+            ],
+            "stone_palette": [
+                "#36333d",
+                "#615b61",
+                "#90898a",
+                "#c3b9ab"
+            ]
+        }
+    }
+}

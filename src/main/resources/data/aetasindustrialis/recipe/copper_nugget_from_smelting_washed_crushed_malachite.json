@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "aetasindustrialis:washed_crushed_malachite",
+  "result": {
+    "id": "aetasindustrialis:copper_nugget",
+    "count": 6
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

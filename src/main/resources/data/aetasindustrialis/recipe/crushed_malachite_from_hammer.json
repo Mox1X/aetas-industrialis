@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetasindustrialis:raw_malachite",
+    "aetasindustrialis:stone_hammer"
+  ],
+  "result": {
+    "id": "aetasindustrialis:crushed_malachite",
+    "count": 1
+  }
+}

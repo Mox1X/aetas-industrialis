@@ -1,0 +1,521 @@
+{
+  "substances": [
+    {
+      "id": "pyrite",
+      "names": {
+        "en_us": "Pyrite",
+        "ru_ru": "Пирит"
+      },
+      "formula": "FeS2",
+      "classes": [
+        "sulfide",
+        "disulfide"
+      ]
+    },
+    {
+      "id": "marcasite",
+      "names": {
+        "en_us": "Marcasite",
+        "ru_ru": "Марказит"
+      },
+      "formula": "FeS2",
+      "classes": [
+        "sulfide",
+        "disulfide"
+      ]
+    },
+    {
+      "id": "copper_sulfate",
+      "names": {
+        "en_us": "Anhydrous Copper(II) Sulfate",
+        "ru_ru": "Безводный сульфат меди(II)"
+      },
+      "formula": "CuSO4",
+      "classes": [
+        "sulfate"
+      ]
+    },
+    {
+      "id": "copper_sulfate_pentahydrate",
+      "names": {
+        "en_us": "Copper(II) Sulfate Pentahydrate",
+        "ru_ru": "Пентагидрат сульфата меди(II)"
+      },
+      "formula": "CuSO4·5H2O",
+      "classes": [
+        "sulfate",
+        "hydrate"
+      ]
+    },
+    {
+      "id": "magnetite",
+      "names": {
+        "en_us": "Magnetite",
+        "ru_ru": "Магнетит"
+      },
+      "formula": "Fe3O4",
+      "classes": [
+        "oxide",
+        "mixed_valence_oxide"
+      ],
+      "mineral_id": "magnetite"
+    },
+    {
+      "id": "iron_iii_oxide",
+      "names": {
+        "en_us": "Iron(III) Oxide",
+        "ru_ru": "Оксид железа(III)"
+      },
+      "formula": "Fe2O3",
+      "classes": [
+        "oxide"
+      ],
+      "mineral_id": "hematite"
+    },
+    {
+      "id": "iron_ii_oxide",
+      "names": {
+        "en_us": "Iron(II) Oxide",
+        "ru_ru": "Оксид железа(II)"
+      },
+      "formula": "FeO",
+      "classes": [
+        "oxide"
+      ]
+    },
+    {
+      "id": "copper_i_oxide",
+      "names": {
+        "en_us": "Copper(I) Oxide",
+        "ru_ru": "Оксид меди(I)"
+      },
+      "formula": "Cu2O",
+      "classes": [
+        "oxide"
+      ]
+    },
+    {
+      "id": "copper_ii_oxide",
+      "names": {
+        "en_us": "Copper(II) Oxide",
+        "ru_ru": "Оксид меди(II)"
+      },
+      "formula": "CuO",
+      "classes": [
+        "oxide"
+      ]
+    },
+    {
+      "id": "zinc_sulfide",
+      "names": {
+        "en_us": "Zinc Sulfide",
+        "ru_ru": "Сульфид цинка"
+      },
+      "formula": "ZnS",
+      "classes": [
+        "sulfide"
+      ],
+      "mineral_id": "sphalerite"
+    },
+    {
+      "id": "lead_ii_sulfide",
+      "names": {
+        "en_us": "Lead(II) Sulfide",
+        "ru_ru": "Сульфид свинца(II)"
+      },
+      "formula": "PbS",
+      "classes": [
+        "sulfide"
+      ],
+      "mineral_id": "galena"
+    },
+    {
+      "id": "chalcopyrite",
+      "names": {
+        "en_us": "Chalcopyrite",
+        "ru_ru": "Халькопирит"
+      },
+      "formula": "CuFeS2",
+      "classes": [
+        "sulfide"
+      ],
+      "mineral_id": "chalcopyrite"
+    },
+    {
+      "id": "molybdenum_disulfide",
+      "names": {
+        "en_us": "Molybdenum Disulfide",
+        "ru_ru": "Дисульфид молибдена"
+      },
+      "formula": "MoS2",
+      "classes": [
+        "sulfide",
+        "disulfide"
+      ],
+      "mineral_id": "molybdenite"
+    },
+    {
+      "id": "iron_ii_sulfate",
+      "names": {
+        "en_us": "Iron(II) Sulfate",
+        "ru_ru": "Сульфат железа(II)"
+      },
+      "formula": "FeSO4",
+      "classes": [
+        "sulfate"
+      ]
+    },
+    {
+      "id": "calcium_sulfate",
+      "names": {
+        "en_us": "Calcium Sulfate",
+        "ru_ru": "Сульфат кальция"
+      },
+      "formula": "CaSO4",
+      "classes": [
+        "sulfate"
+      ]
+    },
+    {
+      "id": "calcium_sulfate_dihydrate",
+      "names": {
+        "en_us": "Calcium Sulfate Dihydrate",
+        "ru_ru": "Дигидрат сульфата кальция"
+      },
+      "formula": "CaSO4·2H2O",
+      "classes": [
+        "sulfate",
+        "hydrate"
+      ],
+      "mineral_id": "gypsum",
+      "anhydrous_id": "calcium_sulfate"
+    },
+    {
+      "id": "barium_sulfate",
+      "names": {
+        "en_us": "Barium Sulfate",
+        "ru_ru": "Сульфат бария"
+      },
+      "formula": "BaSO4",
+      "classes": [
+        "sulfate"
+      ]
+    },
+    {
+      "id": "calcium_fluoride",
+      "names": {
+        "en_us": "Calcium Fluoride",
+        "ru_ru": "Фторид кальция"
+      },
+      "formula": "CaF2",
+      "classes": [
+        "fluoride"
+      ]
+    },
+    {
+      "id": "sodium_fluoride",
+      "names": {
+        "en_us": "Sodium Fluoride",
+        "ru_ru": "Фторид натрия"
+      },
+      "formula": "NaF",
+      "classes": [
+        "fluoride"
+      ]
+    },
+    {
+      "id": "aluminum_fluoride",
+      "names": {
+        "en_us": "Aluminum Fluoride",
+        "ru_ru": "Фторид алюминия"
+      },
+      "formula": "AlF3",
+      "classes": [
+        "fluoride"
+      ]
+    },
+    {
+      "id": "cryolite",
+      "names": {
+        "en_us": "Sodium Hexafluoroaluminate (Cryolite)",
+        "ru_ru": "Гексафтороалюминат натрия (криолит)"
+      },
+      "formula": "Na3AlF6",
+      "classes": [
+        "fluoride",
+        "complex_fluoride"
+      ]
+    },
+    {
+      "id": "silicon_carbide",
+      "names": {
+        "en_us": "Silicon Carbide",
+        "ru_ru": "Карбид кремния"
+      },
+      "formula": "SiC",
+      "classes": [
+        "carbide"
+      ]
+    },
+    {
+      "id": "tungsten_carbide",
+      "names": {
+        "en_us": "Tungsten Carbide",
+        "ru_ru": "Карбид вольфрама"
+      },
+      "formula": "WC",
+      "classes": [
+        "carbide"
+      ]
+    },
+    {
+      "id": "titanium_carbide",
+      "names": {
+        "en_us": "Titanium Carbide",
+        "ru_ru": "Карбид титана"
+      },
+      "formula": "TiC",
+      "classes": [
+        "carbide"
+      ]
+    },
+    {
+      "id": "calcium_carbide",
+      "names": {
+        "en_us": "Calcium Carbide",
+        "ru_ru": "Карбид кальция"
+      },
+      "formula": "CaC2",
+      "classes": [
+        "carbide"
+      ]
+    }
+  ],
+  "item_forms": [
+    {
+      "id": "compound_pyrite",
+      "substance_id": "pyrite",
+      "tint_rgb": [
+        198,
+        163,
+        76
+      ]
+    },
+    {
+      "id": "compound_marcasite",
+      "substance_id": "marcasite",
+      "tint_rgb": [
+        169,
+        156,
+        114
+      ]
+    },
+    {
+      "id": "compound_copper_sulfate",
+      "substance_id": "copper_sulfate",
+      "tint_rgb": [
+        237,
+        235,
+        226
+      ]
+    },
+    {
+      "id": "compound_copper_sulfate_pentahydrate",
+      "substance_id": "copper_sulfate_pentahydrate",
+      "tint_rgb": [
+        63,
+        153,
+        227
+      ]
+    },
+    {
+      "id": "compound_magnetite",
+      "substance_id": "magnetite",
+      "tint_rgb": [
+        87,
+        91,
+        101
+      ]
+    },
+    {
+      "id": "compound_iron_iii_oxide",
+      "substance_id": "iron_iii_oxide",
+      "tint_rgb": [
+        151,
+        67,
+        49
+      ]
+    },
+    {
+      "id": "compound_iron_ii_oxide",
+      "substance_id": "iron_ii_oxide",
+      "tint_rgb": [
+        88,
+        89,
+        85
+      ]
+    },
+    {
+      "id": "compound_copper_i_oxide",
+      "substance_id": "copper_i_oxide",
+      "tint_rgb": [
+        178,
+        68,
+        47
+      ]
+    },
+    {
+      "id": "compound_copper_ii_oxide",
+      "substance_id": "copper_ii_oxide",
+      "tint_rgb": [
+        69,
+        58,
+        56
+      ]
+    },
+    {
+      "id": "compound_zinc_sulfide",
+      "substance_id": "zinc_sulfide",
+      "tint_rgb": [
+        189,
+        156,
+        89
+      ]
+    },
+    {
+      "id": "compound_lead_ii_sulfide",
+      "substance_id": "lead_ii_sulfide",
+      "tint_rgb": [
+        92,
+        103,
+        118
+      ]
+    },
+    {
+      "id": "compound_chalcopyrite",
+      "substance_id": "chalcopyrite",
+      "tint_rgb": [
+        196,
+        147,
+        59
+      ]
+    },
+    {
+      "id": "compound_molybdenum_disulfide",
+      "substance_id": "molybdenum_disulfide",
+      "tint_rgb": [
+        100,
+        108,
+        130
+      ]
+    },
+    {
+      "id": "compound_iron_ii_sulfate",
+      "substance_id": "iron_ii_sulfate",
+      "tint_rgb": [
+        219,
+        216,
+        188
+      ]
+    },
+    {
+      "id": "compound_calcium_sulfate",
+      "substance_id": "calcium_sulfate",
+      "tint_rgb": [
+        221,
+        214,
+        198
+      ]
+    },
+    {
+      "id": "compound_calcium_sulfate_dihydrate",
+      "substance_id": "calcium_sulfate_dihydrate",
+      "tint_rgb": [
+        242,
+        230,
+        216
+      ]
+    },
+    {
+      "id": "compound_barium_sulfate",
+      "substance_id": "barium_sulfate",
+      "tint_rgb": [
+        228,
+        225,
+        210
+      ]
+    },
+    {
+      "id": "compound_calcium_fluoride",
+      "substance_id": "calcium_fluoride",
+      "tint_rgb": [
+        196,
+        181,
+        219
+      ]
+    },
+    {
+      "id": "compound_sodium_fluoride",
+      "substance_id": "sodium_fluoride",
+      "tint_rgb": [
+        222,
+        230,
+        235
+      ]
+    },
+    {
+      "id": "compound_aluminum_fluoride",
+      "substance_id": "aluminum_fluoride",
+      "tint_rgb": [
+        212,
+        224,
+        211
+      ]
+    },
+    {
+      "id": "compound_cryolite",
+      "substance_id": "cryolite",
+      "tint_rgb": [
+        224,
+        235,
+        238
+      ]
+    },
+    {
+      "id": "compound_silicon_carbide",
+      "substance_id": "silicon_carbide",
+      "tint_rgb": [
+        75,
+        106,
+        101
+      ]
+    },
+    {
+      "id": "compound_tungsten_carbide",
+      "substance_id": "tungsten_carbide",
+      "tint_rgb": [
+        99,
+        104,
+        111
+      ]
+    },
+    {
+      "id": "compound_titanium_carbide",
+      "substance_id": "titanium_carbide",
+      "tint_rgb": [
+        81,
+        87,
+        100
+      ]
+    },
+    {
+      "id": "compound_calcium_carbide",
+      "substance_id": "calcium_carbide",
+      "tint_rgb": [
+        127,
+        119,
+        105
+      ]
+    }
+  ]
+}

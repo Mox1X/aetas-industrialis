@@ -1,0 +1,52 @@
+{
+    "source": "raw_needles.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "raw_stibnite": {
+            "highlight_layer": "metallic",
+            "palette": [
+                "#242439",
+                "#44445c",
+                "#60627c",
+                "#8389a1",
+                "#a7b2c7",
+                "#c9d7e1",
+                "#e4f1f6",
+                "#ffffff"
+            ]
+        },
+        "raw_pyrolusite": {
+            "pattern_layer": "branches",
+            "palette": [
+                "#12121c",
+                "#23212c",
+                "#2d2c37",
+                "#3b3c47",
+                "#4d515b",
+                "#646d75",
+                "#849197",
+                "#a9b6b6"
+            ]
+        }
+    }
+}

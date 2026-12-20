@@ -1,0 +1,52 @@
+{
+    "source": "raw_cubic.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "raw_halite": {
+            "highlight_layer": "vitreous",
+            "palette": [
+                "#444565",
+                "#686989",
+                "#8b93b3",
+                "#a0bada",
+                "#c5dcf2",
+                "#e5ecfa",
+                "#fff8ef",
+                "#ffffff"
+            ]
+        },
+        "raw_galena": {
+            "highlight_layer": "metallic",
+            "palette": [
+                "#1c1c2b",
+                "#38354e",
+                "#51516a",
+                "#636f8a",
+                "#8791a7",
+                "#a6b4c3",
+                "#d0d6dc",
+                "#f2f4ef"
+            ]
+        }
+    }
+}

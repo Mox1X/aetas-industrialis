@@ -1,0 +1,39 @@
+{
+    "source": "compound_crest.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "compound_marcasite": {
+            "highlight_layer": "metal",
+            "palette": [
+                "#333040",
+                "#5a514b",
+                "#756451",
+                "#99855b",
+                "#bba672",
+                "#dbca90",
+                "#f6e8b2",
+                "#fffde1"
+            ]
+        }
+    }
+}

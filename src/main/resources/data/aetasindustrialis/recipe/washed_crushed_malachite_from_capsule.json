@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    {
+      "neoforge:ingredient_type": "aetasindustrialis:water_capsule"
+    }
+  ],
+  "result": {
+    "id": "aetasindustrialis:washed_crushed_malachite",
+    "count": 8
+  }
+}

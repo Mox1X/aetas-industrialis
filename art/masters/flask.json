@@ -1,0 +1,59 @@
+{
+    "source": "flask.aseprite",
+    "base_layer": "liquid",
+    "fixed_layers": [
+        "glass",
+        "reflection"
+    ],
+    "roles": [
+        "shadow",
+        "dark",
+        "midtone",
+        "base",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "mercury_flask": {
+            "highlight_layer": "narrow",
+            "palette": [
+                "#34304c",
+                "#565772",
+                "#858499",
+                "#B9BEC8",
+                "#ffffff"
+            ]
+        },
+        "gallium_flask": {
+            "highlight_layer": "broad",
+            "palette": [
+                "#4c5c74",
+                "#778b9f",
+                "#9eafbe",
+                "#C3C8D0",
+                "#eef5ff"
+            ]
+        }
+    },
+    "fixed_colors": {
+        "glass": {
+            "#383838": "#283a56",
+            "#696969": "#4b7091",
+            "#424242": "#613825",
+            "#a7a7a7": "#80b4c8",
+            "#7d7d7d": "#b96b3f",
+            "#dbdbdb": "#bce8eb",
+            "#b9b9b9": "#f0ae61",
+            "#fcfcfc": "#f5ffff"
+        },
+        "reflection": {
+            "#fcfcfc": "#f5ffff"
+        }
+    }
+}

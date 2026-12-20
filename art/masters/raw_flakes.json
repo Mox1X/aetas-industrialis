@@ -1,0 +1,52 @@
+{
+    "source": "raw_flakes.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "edge_shadow",
+        "shadow",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "raw_molybdenite": {
+            "highlight_layer": "silver",
+            "palette": [
+                "#1e233b",
+                "#344061",
+                "#485478",
+                "#536d92",
+                "#7593b3",
+                "#96b6cf",
+                "#c1dbe9",
+                "#edf8ff"
+            ]
+        },
+        "raw_wolframite": {
+            "highlight_layer": "rim",
+            "palette": [
+                "#1e171d",
+                "#453135",
+                "#704338",
+                "#393541",
+                "#514954",
+                "#74656a",
+                "#ac7651",
+                "#dea36b"
+            ]
+        }
+    }
+}

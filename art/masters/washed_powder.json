@@ -1,0 +1,123 @@
+{
+    "source": "washed_powder.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#202020",
+        "#404040",
+        "#606060",
+        "#848484",
+        "#aaaaaa",
+        "#d2d2d2",
+        "#fafafa"
+    ],
+    "items": {
+        "washed_powder_halite": {
+            "palette": [
+                "#444565",
+                "#686989",
+                "#8b93b3",
+                "#a0bada",
+                "#c5dcf2",
+                "#e5ecfa",
+                "#fff8ef"
+            ]
+        },
+        "washed_powder_magnetite": {
+            "palette": [
+                "#11121b",
+                "#222332",
+                "#353948",
+                "#525968",
+                "#80899a",
+                "#9fa9bd",
+                "#c0c9d6"
+            ]
+        },
+        "washed_powder_malachite": {
+            "palette": [
+                "#072a25",
+                "#104332",
+                "#106045",
+                "#188453",
+                "#28a966",
+                "#52ca7c",
+                "#8ce49a"
+            ]
+        },
+        "washed_powder_molybdenite": {
+            "palette": [
+                "#1e233b",
+                "#344061",
+                "#485478",
+                "#536d92",
+                "#7593b3",
+                "#96b6cf",
+                "#c1dbe9"
+            ]
+        },
+        "compound_copper_sulfate": {
+            "palette": [
+                "#424354",
+                "#636777",
+                "#909aa8",
+                "#b4c2ca",
+                "#d4dfe1",
+                "#eff3ed",
+                "#fffef3"
+            ]
+        },
+        "compound_iron_iii_oxide": {
+            "palette": [
+                "#401c25",
+                "#67292a",
+                "#89362b",
+                "#a94a30",
+                "#ca633d",
+                "#e88956",
+                "#ffb47b"
+            ]
+        },
+        "compound_iron_ii_oxide": {
+            "palette": [
+                "#171520",
+                "#292631",
+                "#3d3a44",
+                "#53505a",
+                "#6c6970",
+                "#88858a",
+                "#aaa8a6"
+            ]
+        },
+        "compound_copper_i_oxide": {
+            "palette": [
+                "#320f22",
+                "#511629",
+                "#781f2b",
+                "#982829",
+                "#b93b30",
+                "#d95740",
+                "#f27c56"
+            ]
+        },
+        "compound_copper_ii_oxide": {
+            "palette": [
+                "#0b0a15",
+                "#171626",
+                "#202133",
+                "#2c3043",
+                "#3d4459",
+                "#596682",
+                "#91aaca"
+            ]
+        }
+    }
+}

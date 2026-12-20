@@ -1,0 +1,52 @@
+{
+    "source": "dense_plate.aseprite",
+    "base_layer": "metal",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "bevel",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "rhodium_dense_plate": {
+            "highlight_layer": "mirror",
+            "palette": [
+                "#302d41",
+                "#57526a",
+                "#736f89",
+                "#938fa7",
+                "#b7b5c7",
+                "#DCDCE1",
+                "#efeff6",
+                "#ffffff"
+            ]
+        },
+        "dubnium_dense_plate": {
+            "highlight_layer": "satin",
+            "palette": [
+                "#252d39",
+                "#434f60",
+                "#5a6b80",
+                "#79899c",
+                "#9baabd",
+                "#C3C8D0",
+                "#dce1e6",
+                "#eef2f4"
+            ]
+        }
+    }
+}

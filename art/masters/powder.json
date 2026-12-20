@@ -1,0 +1,99 @@
+{
+    "source": "powder.aseprite",
+    "base_layer": "mineral",
+    "stone_layer": "stone",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#202020",
+        "#404040",
+        "#606060",
+        "#848484",
+        "#aaaaaa",
+        "#d2d2d2",
+        "#fafafa"
+    ],
+    "stone_palette": [
+        "#383838",
+        "#606060",
+        "#909090",
+        "#c0c0c0"
+    ],
+    "items": {
+        "powder_halite": {
+            "palette": [
+                "#444565",
+                "#686989",
+                "#8b93b3",
+                "#a0bada",
+                "#c5dcf2",
+                "#e5ecfa",
+                "#fff8ef"
+            ],
+            "stone_palette": [
+                "#484553",
+                "#817772",
+                "#afa396",
+                "#d5c9bc"
+            ]
+        },
+        "powder_magnetite": {
+            "palette": [
+                "#11121b",
+                "#222332",
+                "#353948",
+                "#525968",
+                "#80899a",
+                "#9fa9bd",
+                "#c0c9d6"
+            ],
+            "stone_palette": [
+                "#34323c",
+                "#655e5f",
+                "#938a7e",
+                "#c4bbab"
+            ]
+        },
+        "powder_malachite": {
+            "palette": [
+                "#072a25",
+                "#104332",
+                "#106045",
+                "#188453",
+                "#28a966",
+                "#52ca7c",
+                "#8ce49a"
+            ],
+            "stone_palette": [
+                "#263832",
+                "#49584b",
+                "#889076",
+                "#b4b39b"
+            ]
+        },
+        "powder_molybdenite": {
+            "palette": [
+                "#1e233b",
+                "#344061",
+                "#485478",
+                "#536d92",
+                "#7593b3",
+                "#96b6cf",
+                "#c1dbe9"
+            ],
+            "stone_palette": [
+                "#32323f",
+                "#57545b",
+                "#948d84",
+                "#c0b8ac"
+            ]
+        }
+    }
+}

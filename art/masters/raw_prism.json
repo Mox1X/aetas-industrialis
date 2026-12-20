@@ -1,0 +1,67 @@
+{
+    "source": "raw_prism.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "raw_apatite": {
+            "highlight_layer": "vitreous",
+            "palette": [
+                "#123343",
+                "#14565c",
+                "#117477",
+                "#129889",
+                "#2ab69a",
+                "#56d9b3",
+                "#94f2cf",
+                "#dbfff0"
+            ]
+        },
+        "raw_azurite": {
+            "highlight_layer": "vitreous",
+            "secondary_layer": "secondary",
+            "palette": [
+                "#101437",
+                "#172661",
+                "#1b378d",
+                "#204eb6",
+                "#286edb",
+                "#409afb",
+                "#78caff",
+                "#c9f5ff"
+            ]
+        },
+        "compound_copper_sulfate_pentahydrate": {
+            "highlight_layer": "vitreous",
+            "secondary_layer": "secondary",
+            "palette": [
+                "#101745",
+                "#133679",
+                "#1455b7",
+                "#127beb",
+                "#169efa",
+                "#4ecbff",
+                "#8deaff",
+                "#ecffff"
+            ]
+        }
+    }
+}

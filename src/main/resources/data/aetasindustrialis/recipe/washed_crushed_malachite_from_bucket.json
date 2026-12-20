@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "aetasindustrialis:crushed_malachite",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "aetasindustrialis:washed_crushed_malachite",
+    "count": 8
+  }
+}

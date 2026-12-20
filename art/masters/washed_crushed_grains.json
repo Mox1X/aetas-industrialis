@@ -1,0 +1,72 @@
+{
+    "source": "washed_crushed_grains.aseprite",
+    "base_layer": "mineral",
+    "stone_layer": "stone",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#202020",
+        "#404040",
+        "#606060",
+        "#848484",
+        "#aaaaaa",
+        "#d2d2d2",
+        "#fafafa"
+    ],
+    "stone_palette": [
+        "#383838",
+        "#606060",
+        "#909090",
+        "#c0c0c0"
+    ],
+    "items": {
+        "washed_crushed_malachite": {
+            "palette": [
+                "#072a25",
+                "#104332",
+                "#106045",
+                "#188453",
+                "#28a966",
+                "#52ca7c",
+                "#8ce49a"
+            ],
+            "stone_palette": [
+                "#36333d",
+                "#615b61",
+                "#90898a",
+                "#c3b9ab"
+            ]
+        },
+        "compound_magnetite": {
+            "stone_layer": false,
+            "palette": [
+                "#10111f",
+                "#202338",
+                "#32374c",
+                "#464f62",
+                "#677284",
+                "#97a8b7",
+                "#d0dfdf"
+            ]
+        },
+        "compound_zinc_sulfide": {
+            "stone_layer": false,
+            "palette": [
+                "#483443",
+                "#755342",
+                "#a87546",
+                "#cf9e56",
+                "#eacb7c",
+                "#f8e9ab",
+                "#fffde1"
+            ]
+        }
+    }
+}

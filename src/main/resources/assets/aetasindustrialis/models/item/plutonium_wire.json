@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "aetasindustrialis:item/plutonium_wire"
+  }
+}

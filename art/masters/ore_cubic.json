@@ -1,0 +1,43 @@
+{
+    "source": "ore_cubic.aseprite",
+    "base_layer": "mineral",
+    "fixed_layers": [
+        "stone",
+        "relief"
+    ],
+    "roles": [
+        "shadow",
+        "dark",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "halite_ore": {
+            "palette": [
+                "#666884",
+                "#9097b1",
+                "#b9c9df",
+                "#e3ebf7",
+                "#fffaf1"
+            ]
+        },
+        "galena_ore": {
+            "palette": [
+                "#232337",
+                "#3d4056",
+                "#494c65",
+                "#798399",
+                "#b9c5d7"
+            ],
+            "highlight_layer": "metallic"
+        }
+    }
+}

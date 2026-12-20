@@ -1,0 +1,37 @@
+{
+    "source": "raw_rounded.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#202020",
+        "#404040",
+        "#606060",
+        "#848484",
+        "#aaaaaa",
+        "#d2d2d2",
+        "#fafafa"
+    ],
+    "items": {
+        "raw_malachite": {
+            "pattern_layer": "bands",
+            "highlight_layer": "highlight",
+            "palette": [
+                "#072a25",
+                "#104332",
+                "#106045",
+                "#188453",
+                "#28a966",
+                "#52ca7c",
+                "#8ce49a"
+            ]
+        }
+    }
+}

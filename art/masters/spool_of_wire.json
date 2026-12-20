@@ -1,0 +1,83 @@
+{
+    "source": "spool_of_wire.aseprite",
+    "base_layer": "wire",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "bevel",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "rhodium_spool_of_wire": {
+            "highlight_layer": "mirror",
+            "palette": [
+                "#302d41",
+                "#57526a",
+                "#736f89",
+                "#938fa7",
+                "#b7b5c7",
+                "#DCDCE1",
+                "#efeff6",
+                "#ffffff"
+            ]
+        },
+        "dubnium_spool_of_wire": {
+            "highlight_layer": "satin",
+            "palette": [
+                "#252d39",
+                "#434f60",
+                "#5a6b80",
+                "#79899c",
+                "#9baabd",
+                "#C3C8D0",
+                "#dce1e6",
+                "#eef2f4"
+            ]
+        }
+    },
+    "fixed_layers": [
+        "back_flange",
+        "core",
+        "front_flange"
+    ],
+    "empty_preview": "empty_spool.png",
+    "fixed_colors": {
+        "back_flange": {
+            "#1e1e1e": "#1b1d29",
+            "#393939": "#343848",
+            "#585858": "#50586a",
+            "#7e7e7e": "#747f91",
+            "#b0b0b0": "#a7b2bd",
+            "#e0e0e0": "#dae2e3"
+        },
+        "core": {
+            "#1e1e1e": "#1b1d29",
+            "#393939": "#343848",
+            "#585858": "#50586a",
+            "#7e7e7e": "#747f91",
+            "#b0b0b0": "#a7b2bd"
+        },
+        "front_flange": {
+            "#1e1e1e": "#1b1d29",
+            "#393939": "#343848",
+            "#585858": "#50586a",
+            "#7e7e7e": "#747f91",
+            "#b0b0b0": "#a7b2bd",
+            "#e0e0e0": "#dae2e3"
+        }
+    }
+}

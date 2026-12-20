@@ -1,0 +1,52 @@
+{
+    "source": "tablets.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "compound_calcium_sulfate_dihydrate": {
+            "highlight_layer": "vitreous",
+            "palette": [
+                "#46405b",
+                "#69647a",
+                "#898499",
+                "#a6a7b6",
+                "#c5c9cf",
+                "#e3e5df",
+                "#f4f3e6",
+                "#fffef7"
+            ]
+        },
+        "compound_barium_sulfate": {
+            "highlight_layer": "vitreous",
+            "palette": [
+                "#514858",
+                "#746b73",
+                "#92878a",
+                "#afa6a0",
+                "#cfc7b9",
+                "#e6deca",
+                "#f5efd9",
+                "#fffbed"
+            ]
+        }
+    }
+}

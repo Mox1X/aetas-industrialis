@@ -1,0 +1,33 @@
+{
+    "source": "ore_rounded.aseprite",
+    "base_layer": "mineral",
+    "fixed_layers": [
+        "stone",
+        "relief"
+    ],
+    "roles": [
+        "shadow",
+        "dark",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "malachite_ore": {
+            "palette": [
+                "#184934",
+                "#166345",
+                "#218555",
+                "#39aa6a",
+                "#75d591"
+            ]
+        }
+    }
+}

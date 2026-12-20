@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "aetasindustrialis:wolframite_ore",
+    "aetasindustrialis:molybdenite_ore",
+    "aetasindustrialis:rutile_ore",
+    "aetasindustrialis:zircon_ore",
+    "aetasindustrialis:monazite_ore",
+    "aetasindustrialis:columbite_tantalite_ore",
+    "aetasindustrialis:uraninite_ore",
+    "aetasindustrialis:carnotite_ore"
+  ]
+}

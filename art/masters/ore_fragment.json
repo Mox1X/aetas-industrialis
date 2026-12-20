@@ -1,0 +1,72 @@
+{
+    "source": "ore_fragment.aseprite",
+    "fixed_layers": [
+        "stone"
+    ],
+    "roles": [
+        "outline",
+        "shadow",
+        "midtone",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "items": {
+        "native_gold_ore": {
+            "pattern_layer": "vein",
+            "palette": [
+                "#653416",
+                "#a65710",
+                "#e48c13",
+                "#ffca28",
+                "#ffeb63",
+                "#fffac5"
+            ],
+            "relief_layer": "vein_relief"
+        },
+        "carnotite_ore": {
+            "pattern_layer": "crust",
+            "palette": [
+                "#52431a",
+                "#958026",
+                "#c8b11e",
+                "#eddf27",
+                "#fff567",
+                "#fffdb0"
+            ],
+            "relief_layer": "crust_relief"
+        },
+        "magnetite_ore": {
+            "pattern_layer": "fracture",
+            "palette": [
+                "#11121b",
+                "#222332",
+                "#353948",
+                "#525968",
+                "#80899a",
+                "#c0c9d6"
+            ],
+            "relief_layer": "fracture_relief"
+        },
+        "hematite_ore": {
+            "pattern_layer": "cleavage",
+            "palette": [
+                "#231b26",
+                "#42303a",
+                "#61404a",
+                "#974439",
+                "#c46845",
+                "#e99a60"
+            ],
+            "relief_layer": "cleavage_relief"
+        }
+    },
+    "source_palette": [
+        "#242424",
+        "#4b4b4b",
+        "#727272",
+        "#9e9e9e",
+        "#cfcfcf",
+        "#fafafa"
+    ]
+}

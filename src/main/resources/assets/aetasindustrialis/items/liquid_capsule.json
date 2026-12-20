@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "aetasindustrialis:capsule_fluid",
+    "on_true": {
+      "type": "neoforge:fluid_container",
+      "fluid": "minecraft:empty",
+      "textures": {
+        "base": "aetasindustrialis:item/capsule_layer_0",
+        "fluid": "aetasindustrialis:item/capsule_layer_1"
+      }
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "aetasindustrialis:item/liquid_capsule_empty"
+    }
+  }
+}

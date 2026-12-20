@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "aetasindustrialis:chalcopyrite_ore",
+    "aetasindustrialis:bornite_ore",
+    "aetasindustrialis:sphalerite_ore",
+    "aetasindustrialis:galena_ore",
+    "aetasindustrialis:pentlandite_ore",
+    "aetasindustrialis:cobaltite_ore",
+    "aetasindustrialis:chromite_ore",
+    "aetasindustrialis:pyrolusite_ore",
+    "aetasindustrialis:bauxite_ore",
+    "aetasindustrialis:ilmenite_ore",
+    "aetasindustrialis:spodumene_ore",
+    "aetasindustrialis:native_gold_ore",
+    "aetasindustrialis:acanthite_ore",
+    "aetasindustrialis:cinnabar_ore",
+    "aetasindustrialis:stibnite_ore",
+    "aetasindustrialis:arsenopyrite_ore"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+    "source": "briquette.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "compound_tungsten_carbide": {
+            "highlight_layer": "metal",
+            "palette": [
+                "#10101b",
+                "#262435",
+                "#353546",
+                "#494c5c",
+                "#636978",
+                "#858e99",
+                "#aab6bd",
+                "#d9e1dc"
+            ]
+        },
+        "compound_titanium_carbide": {
+            "highlight_layer": "metal",
+            "palette": [
+                "#212132",
+                "#383949",
+                "#505467",
+                "#686f80",
+                "#88909d",
+                "#a5afba",
+                "#d4dce0",
+                "#f7faf5"
+            ]
+        }
+    }
+}

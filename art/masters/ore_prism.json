@@ -1,0 +1,44 @@
+{
+    "source": "ore_prism.aseprite",
+    "base_layer": "mineral",
+    "fixed_layers": [
+        "stone",
+        "relief"
+    ],
+    "roles": [
+        "shadow",
+        "dark",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "apatite_ore": {
+            "palette": [
+                "#114748",
+                "#116966",
+                "#159380",
+                "#36bd9c",
+                "#85e5c3"
+            ]
+        },
+        "azurite_ore": {
+            "palette": [
+                "#101739",
+                "#172d75",
+                "#204da9",
+                "#2e78d4",
+                "#69bcff"
+            ],
+            "secondary_layer": "secondary",
+            "secondary_relief_layer": "secondary_relief"
+        }
+    }
+}

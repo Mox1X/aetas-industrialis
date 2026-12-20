@@ -1,0 +1,52 @@
+{
+    "source": "compound_cube.aseprite",
+    "base_layer": "mineral",
+    "roles": [
+        "outline_dark",
+        "outline_lit",
+        "shadow",
+        "side",
+        "base",
+        "light",
+        "edge",
+        "highlight"
+    ],
+    "source_palette": [
+        "#1e1e1e",
+        "#3a3a3a",
+        "#575757",
+        "#767676",
+        "#979797",
+        "#b9b9b9",
+        "#dcdcdc",
+        "#fcfcfc"
+    ],
+    "items": {
+        "compound_pyrite": {
+            "highlight_layer": "metal",
+            "palette": [
+                "#372633",
+                "#664332",
+                "#895932",
+                "#ae7838",
+                "#d2a348",
+                "#edca65",
+                "#ffe699",
+                "#fffbd6"
+            ]
+        },
+        "compound_lead_ii_sulfide": {
+            "highlight_layer": "metal",
+            "palette": [
+                "#101020",
+                "#222339",
+                "#31324a",
+                "#43475e",
+                "#60677d",
+                "#909bb0",
+                "#c8d7e6",
+                "#f5ffff"
+            ]
+        }
+    }
+}

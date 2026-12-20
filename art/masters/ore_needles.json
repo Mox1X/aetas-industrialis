@@ -1,0 +1,43 @@
+{
+    "source": "ore_needles.aseprite",
+    "base_layer": "mineral",
+    "fixed_layers": [
+        "stone",
+        "relief"
+    ],
+    "roles": [
+        "shadow",
+        "dark",
+        "base",
+        "light",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "stibnite_ore": {
+            "palette": [
+                "#303047",
+                "#52546b",
+                "#8792ae",
+                "#bdcde0",
+                "#edf4ff"
+            ]
+        },
+        "pyrolusite_ore": {
+            "palette": [
+                "#14131d",
+                "#22232d",
+                "#353742",
+                "#555a67",
+                "#9399a3"
+            ],
+            "pattern_layer": "branches"
+        }
+    }
+}

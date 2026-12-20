@@ -1,0 +1,66 @@
+{
+    "source": "capsule.aseprite",
+    "base_layer": "window",
+    "fixed_layers": [
+        "shell"
+    ],
+    "marker_layer": "marker",
+    "roles": [
+        "shadow",
+        "dark",
+        "midtone",
+        "base",
+        "highlight"
+    ],
+    "source_palette": [
+        "#303030",
+        "#585858",
+        "#919191",
+        "#cacaca",
+        "#f8f8f8"
+    ],
+    "items": {
+        "oxygen_gas_capsule": {
+            "highlight_layer": "satin",
+            "palette": [
+                "#31518d",
+                "#488ae0",
+                "#85caff",
+                "#D2E6FF",
+                "#f3fdff"
+            ],
+            "marker_visible": false
+        },
+        "chlorine_gas_capsule": {
+            "highlight_layer": "satin",
+            "palette": [
+                "#475d22",
+                "#7d9e26",
+                "#afcf48",
+                "#D2EB8C",
+                "#f5ffd4"
+            ],
+            "marker_visible": false
+        }
+    },
+    "layers": {
+        "shell": "capsule_layer_0",
+        "empty": "capsule_layer_1"
+    },
+    "fixed_colors": {
+        "shell": {
+            "#1e1e1e": "#1b1d29",
+            "#393939": "#343848",
+            "#585858": "#50586a",
+            "#7e7e7e": "#747f91",
+            "#b0b0b0": "#a7b2bd",
+            "#e0e0e0": "#dae2e3"
+        },
+        "empty": {
+            "#1e1e1e": "#1b1d29",
+            "#393939": "#343848",
+            "#585858": "#50586a",
+            "#7e7e7e": "#747f91"
+        }
+    }
+}
