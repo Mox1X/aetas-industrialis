@@ -34,6 +34,7 @@ final class MaterialItems {
 
     static void register(IEventBus modBus) {
         registerMaterials();
+        registerCompounds();
         registerLiquidCapsules();
 
         BLOCKS.register(modBus);
@@ -65,6 +66,18 @@ final class MaterialItems {
                 ores.forEach(item -> output.accept(item.get()));
                 output.accept(STONE_HAMMER.get());
             })
+            .build());
+    }
+
+    private static void registerCompounds() {
+        var compounds = loadCatalog("/aetasindustrialis/compound_items.txt").stream()
+            .map(ITEMS::registerSimpleItem)
+            .toList();
+
+        TABS.register("compounds", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup." + AetasIndustrialis.MOD_ID + ".compounds"))
+            .icon(() -> compounds.getFirst().get().getDefaultInstance())
+            .displayItems((parameters, output) -> compounds.forEach(item -> output.accept(item.get())))
             .build());
     }
 
